@@ -12,8 +12,8 @@
 
   <ItemGroup>
     <!-- وابستگی‌های برنامه -->
-    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="10.0.14" />
-    <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="10.0.14" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Configuration.Json" Version="11.0.0" />
 
     <!-- وابستگی‌های تست (نسخه ثابت؛ به‌روزرسانی فقط با PR جداگانه) -->
     <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.11.0" />
